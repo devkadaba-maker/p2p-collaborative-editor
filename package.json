@@ -1,0 +1,20 @@
+{
+    "name": "p2p-collaborative-editor",
+    "version": "1.0.0",
+    "description": "P2P Collaborative Editor with CRDTs and WebRTC",
+    "scripts": {
+        "build": "cd client && npm install && npm run build",
+        "start": "node server/index.js",
+        "dev:client": "cd client && npm run dev",
+        "dev:server": "cd server && npm run dev"
+    },
+    "keywords": [
+        "crdt",
+        "webrtc",
+        "p2p",
+        "collaborative-editing",
+        "yjs"
+    ],
+    "author": "",
+    "license": "MIT"
+}
