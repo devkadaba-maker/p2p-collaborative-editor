@@ -129,3 +129,6 @@ IndexedDB stores the Yjs document locally:
 ## License
 
 MIT
+
+
+<!-- Trigger Vercel deployment -->
